@@ -202,8 +202,10 @@ browser ownership. Use the browser’s own password manager manually.
 
 **Requires the signed build.** Passkeys need the `associated-domains`
 entitlement, which cannot be attached to a bare executable, so a Homebrew
-source build stays on the Keychain key. Use the signed archive from
-[Releases](https://github.com/ardabotai/agent-creds/releases).
+source build stays on the Keychain key. Use the signed archive at
+[downloads.ardabot.ai](https://downloads.ardabot.ai/agent-creds/agent-creds-v1.0.2-macos-universal.zip)
+and verify it against the
+[checksum](https://downloads.ardabot.ai/agent-creds/agent-creds-v1.0.2-macos-universal.zip.sha256).
 
 The relying party is `agentcreds.vercel.app`, which serves the association file
 that authorizes this app. Point it elsewhere with `AGENTCREDS_RELYING_PARTY`
